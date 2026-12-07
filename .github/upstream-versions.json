@@ -1,10 +1,10 @@
 {
-  "DirectedEdges/specs": "specs-cli@0.40.0",
+  "DirectedEdges/specs": "specs-cli@0.41.0",
   "JustasMonkev/mcp-accessibility-scanner": "2.0.9",
   "harlan-zw/unlighthouse": "v0.20.0",
   "microsoft/playwright-mcp": "v0.0.86",
   "murphytrueman/design-system-ops": "v2.0.0",
   "obra/superpowers": "v7.0.2",
-  "pbakaus/impeccable": "skill-v4.12.1",
+  "pbakaus/impeccable": "engine-v0.1.38",
   "southleft/figma-console-mcp": "v2.5.1"
 }
